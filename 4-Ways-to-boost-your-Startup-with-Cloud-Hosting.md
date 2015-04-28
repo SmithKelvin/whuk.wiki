@@ -1,0 +1,18 @@
+<p align="justify">The projected growth of world’s data volume is predicted to be 40% every year and 50 times by 2020. This growth in the volume of Big Data has attracted plenty of enthusiasm and should be matched by even greater value. Anyone who has newly started a business knows that intelligent capital spending is absolutely critical for success, and the cloud essentially provides access to enterprise-level architecture without enterprise-level costs.</p>
+
+<p align="justify">Cloud storage means minimal downtime and it remarkably reduces the possibility of losing data because rather than storing it in one physical location, information is placed in several&nbsp;servers at multiple locations.</p>
+
+<p align="justify">Cloud computing has immense untapped potential in this area. Startups can gain meaningful insights from their datasets to make well informed decisions. This can be enabled with flexible cloud infrastructure in place. Given below are the top 4 ways to boost your startup with cloud hosting:</p>
+
+<p align="justify"><b><span>1)<span>&nbsp; </span></span></b><b>Scaling Startups seamlessly: </b>Businesses are bound to grow. An effective cloud hosting service is required as they enter new markets around the globe especially in competitive industries with quickly changing trends. The move to the cloud will dramatically boost the business reach and help in achieving targets without interruption and unnecessary redundancies.</p>
+<p align="justify">WHUK will empower your site to scale effortlessly. As your business grows, the amount of storage required can be added whenever necessary without any hassles.</p>
+
+<p align="justify"><b><span>2)<span>&nbsp; </span></span></b><b>Meet fluctuating demand with customized architectures: </b>If your startup offers a specialty product or service with seasonal demand, which demands greater capacity during the holiday season, customized cloud architectures are the right fit. Stating in other words, startups should have the freedom to choose what they require, with options for the amount of CPU, memory, storage, and other add-ons.</p>
+
+<p align="justify">As a flexible Infrastructure-as-a-Service with unmanaged virtual machines for businesses to configure their own packages, WHUK provides plenty of options for customization: physical servers, private cloud. Moreover, its application programming interface provides for the automation of tasks based on business logic, the monitoring of infrastructure, and the scaling of applications on demand.</p>
+
+<p align="justify"><b><span>3)<span>&nbsp; </span></span></b><b>Skyrocketing speeds at unbelievable costs: </b>&nbsp;Moving projects to the cloud saves a lot of time and money. Without the need to buy and operate physical gear, the acquisition of storage is fuss-free, deploying customized bare metal servers is just a matter of minutes.</p>
+<p align="justify">WHUK’s <a href="https://www.webhosting.uk.com/cloud-hosting.php" target="">cloud hosting</a> platform is a cost effective solution for the storage of unstructured data like- email archives, media files and data backups.</p>
+
+<p align="justify"><b><span>4)<span>&nbsp; </span></span></b><b>Enhanced Security and Privacy: </b>With the ever increasing amount of breaches and even stringent regulatory demands, guarantees of security and privacy provide more than just peace of mind. They allow startups to focus on their core businesses without worrying about risk management of important business data or applications.</p>
+<p align="justify">The physical and logical security of WHUK datacenters is state of the art. Complete control over data is guaranteed and some of the services include vulnerability scanning and keeping of cloud backups.</p>
